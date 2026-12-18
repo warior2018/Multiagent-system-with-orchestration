@@ -1,0 +1,52 @@
+[
+  { "id": "cpu-r5-5600", "category": "cpu", "name": "AMD Ryzen 5 5600", "brand": "AMD", "price": 95, "socket": "AM4", "cores": 6, "tdp": 65, "perf": 52, "igpu": false, "includesCooler": true },
+  { "id": "cpu-r5-8600g", "category": "cpu", "name": "AMD Ryzen 5 8600G", "brand": "AMD", "price": 175, "socket": "AM5", "cores": 6, "tdp": 65, "perf": 60, "igpu": true, "includesCooler": true },
+  { "id": "cpu-r5-7600", "category": "cpu", "name": "AMD Ryzen 5 7600", "brand": "AMD", "price": 185, "socket": "AM5", "cores": 6, "tdp": 65, "perf": 66, "igpu": true, "includesCooler": true },
+  { "id": "cpu-r7-7700", "category": "cpu", "name": "AMD Ryzen 7 7700", "brand": "AMD", "price": 255, "socket": "AM5", "cores": 8, "tdp": 65, "perf": 74, "igpu": true, "includesCooler": true },
+  { "id": "cpu-r7-9800x3d", "category": "cpu", "name": "AMD Ryzen 7 9800X3D", "brand": "AMD", "price": 470, "socket": "AM5", "cores": 8, "tdp": 120, "perf": 92, "igpu": true, "includesCooler": false },
+  { "id": "cpu-r9-9900x", "category": "cpu", "name": "AMD Ryzen 9 9900X", "brand": "AMD", "price": 390, "socket": "AM5", "cores": 12, "tdp": 120, "perf": 88, "igpu": true, "includesCooler": false },
+  { "id": "cpu-i3-12100", "category": "cpu", "name": "Intel Core i3-12100", "brand": "Intel", "price": 95, "socket": "LGA1700", "cores": 4, "tdp": 60, "perf": 45, "igpu": true, "includesCooler": true },
+  { "id": "cpu-i5-12400f", "category": "cpu", "name": "Intel Core i5-12400F", "brand": "Intel", "price": 110, "socket": "LGA1700", "cores": 6, "tdp": 65, "perf": 55, "igpu": false, "includesCooler": true },
+  { "id": "cpu-i5-14600k", "category": "cpu", "name": "Intel Core i5-14600K", "brand": "Intel", "price": 260, "socket": "LGA1700", "cores": 14, "tdp": 125, "perf": 80, "igpu": true, "includesCooler": false },
+  { "id": "cpu-u7-265k", "category": "cpu", "name": "Intel Core Ultra 7 265K", "brand": "Intel", "price": 330, "socket": "LGA1851", "cores": 20, "tdp": 125, "perf": 86, "igpu": true, "includesCooler": false },
+
+  { "id": "mb-b550m", "category": "motherboard", "name": "MSI B550M PRO-VDH", "price": 95, "socket": "AM4", "ramType": "DDR4", "formFactor": "mATX" },
+  { "id": "mb-a620m", "category": "motherboard", "name": "ASRock A620M-HDV/M.2+", "price": 85, "socket": "AM5", "ramType": "DDR5", "formFactor": "mATX" },
+  { "id": "mb-b650", "category": "motherboard", "name": "Gigabyte B650 GAMING X AX", "price": 165, "socket": "AM5", "ramType": "DDR5", "formFactor": "ATX" },
+  { "id": "mb-b650i", "category": "motherboard", "name": "ASUS ROG STRIX B650E-I", "price": 280, "socket": "AM5", "ramType": "DDR5", "formFactor": "ITX" },
+  { "id": "mb-h610m", "category": "motherboard", "name": "ASUS PRIME H610M-E D4", "price": 80, "socket": "LGA1700", "ramType": "DDR4", "formFactor": "mATX" },
+  { "id": "mb-b760", "category": "motherboard", "name": "MSI PRO B760-P WIFI DDR5", "price": 150, "socket": "LGA1700", "ramType": "DDR5", "formFactor": "ATX" },
+  { "id": "mb-z890", "category": "motherboard", "name": "ASUS TUF GAMING Z890-PLUS WIFI", "price": 290, "socket": "LGA1851", "ramType": "DDR5", "formFactor": "ATX" },
+
+  { "id": "ram-d4-16", "category": "ram", "name": "Kingston FURY Beast 16GB (2x8) DDR4-3200", "price": 40, "ramType": "DDR4", "capacityGB": 16 },
+  { "id": "ram-d4-32", "category": "ram", "name": "Corsair Vengeance LPX 32GB (2x16) DDR4-3200", "price": 70, "ramType": "DDR4", "capacityGB": 32 },
+  { "id": "ram-d5-16", "category": "ram", "name": "Kingston FURY Beast 16GB (2x8) DDR5-5600", "price": 55, "ramType": "DDR5", "capacityGB": 16 },
+  { "id": "ram-d5-32", "category": "ram", "name": "G.Skill Flare X5 32GB (2x16) DDR5-6000", "price": 105, "ramType": "DDR5", "capacityGB": 32 },
+  { "id": "ram-d5-64", "category": "ram", "name": "Corsair Vengeance 64GB (2x32) DDR5-6000", "price": 210, "ramType": "DDR5", "capacityGB": 64 },
+
+  { "id": "gpu-rx6600", "category": "gpu", "name": "AMD Radeon RX 6600 8GB", "brand": "AMD", "price": 210, "vramGB": 8, "tdp": 132, "lengthMm": 240, "perf": 40 },
+  { "id": "gpu-arc-b580", "category": "gpu", "name": "Intel Arc B580 12GB", "brand": "Intel", "price": 270, "vramGB": 12, "tdp": 190, "lengthMm": 272, "perf": 52 },
+  { "id": "gpu-rtx5060", "category": "gpu", "name": "NVIDIA GeForce RTX 5060 8GB", "brand": "NVIDIA", "price": 300, "vramGB": 8, "tdp": 145, "lengthMm": 250, "perf": 55 },
+  { "id": "gpu-rx9060xt", "category": "gpu", "name": "AMD Radeon RX 9060 XT 16GB", "brand": "AMD", "price": 360, "vramGB": 16, "tdp": 160, "lengthMm": 280, "perf": 62 },
+  { "id": "gpu-rtx5070", "category": "gpu", "name": "NVIDIA GeForce RTX 5070 12GB", "brand": "NVIDIA", "price": 560, "vramGB": 12, "tdp": 250, "lengthMm": 300, "perf": 78 },
+  { "id": "gpu-rx9070xt", "category": "gpu", "name": "AMD Radeon RX 9070 XT 16GB", "brand": "AMD", "price": 650, "vramGB": 16, "tdp": 304, "lengthMm": 320, "perf": 85 },
+  { "id": "gpu-rtx5080", "category": "gpu", "name": "NVIDIA GeForce RTX 5080 16GB", "brand": "NVIDIA", "price": 1100, "vramGB": 16, "tdp": 360, "lengthMm": 340, "perf": 100 },
+
+  { "id": "ssd-500", "category": "storage", "name": "Crucial P3 500GB NVMe", "price": 35, "capacityGB": 500 },
+  { "id": "ssd-1tb", "category": "storage", "name": "WD Blue SN5000 1TB NVMe", "price": 65, "capacityGB": 1000 },
+  { "id": "ssd-2tb", "category": "storage", "name": "Samsung 990 EVO Plus 2TB NVMe", "price": 130, "capacityGB": 2000 },
+
+  { "id": "psu-450", "category": "psu", "name": "be quiet! System Power 10 450W", "price": 45, "watts": 450 },
+  { "id": "psu-650", "category": "psu", "name": "Corsair RM650e 650W Gold", "price": 85, "watts": 650 },
+  { "id": "psu-750", "category": "psu", "name": "MSI MAG A750GL 750W Gold", "price": 95, "watts": 750 },
+  { "id": "psu-850", "category": "psu", "name": "Corsair RM850e 850W Gold", "price": 120, "watts": 850 },
+
+  { "id": "case-mini", "category": "case", "name": "Cooler Master NR200P (ITX)", "price": 95, "supports": ["ITX"], "maxGpuLengthMm": 330 },
+  { "id": "case-matx", "category": "case", "name": "Zalman T3 Plus (mATX)", "price": 40, "supports": ["mATX", "ITX"], "maxGpuLengthMm": 265 },
+  { "id": "case-atx", "category": "case", "name": "Phanteks XT Pro (ATX)", "price": 75, "supports": ["ATX", "mATX", "ITX"], "maxGpuLengthMm": 415 },
+  { "id": "case-airflow", "category": "case", "name": "Fractal Design North (ATX)", "price": 140, "supports": ["ATX", "mATX", "ITX"], "maxGpuLengthMm": 355 },
+
+  { "id": "cool-ak400", "category": "cooler", "name": "DeepCool AK400", "price": 30, "sockets": ["AM4", "AM5", "LGA1700", "LGA1851"] },
+  { "id": "cool-pa120", "category": "cooler", "name": "Thermalright Peerless Assassin 120 SE", "price": 40, "sockets": ["AM4", "AM5", "LGA1700", "LGA1851"] },
+  { "id": "cool-aio360", "category": "cooler", "name": "Arctic Liquid Freezer III 360", "price": 95, "sockets": ["AM4", "AM5", "LGA1700", "LGA1851"] }
+]

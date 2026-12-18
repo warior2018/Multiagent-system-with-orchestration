@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PC Build Team</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 900px; margin: 0 auto; padding: 24px 16px; background: #f4f6f8; color: #222; }
+    h1 { margin: 0 0 4px; }
+    h2 { font-size: 17px; margin: 0 0 8px; }
+    .sub { color: #666; margin: 0 0 20px; }
+    .box { background: #fff; border: 1px solid #dde3e8; border-radius: 10px; padding: 16px; margin-bottom: 16px; }
+    .pipeline { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+    .stage { padding: 6px 10px; border-radius: 14px; background: #e9edf1; color: #667; font-size: 13px; }
+    .stage.active { background: #2b5f8a; color: #fff; }
+    .stage.done { background: #d7ead8; color: #2f7d32; }
+    #chat { display: grid; gap: 10px; min-height: 120px; max-height: 60vh; overflow-y: auto; }
+    .msg { padding: 10px 12px; border-radius: 8px; white-space: pre-wrap; line-height: 1.45; }
+    .user { background: #2b5f8a; color: #fff; justify-self: end; max-width: 80%; }
+    .bot { background: #eef2f5; max-width: 95%; font-family: ui-monospace, monospace; font-size: 13px; }
+    .step { font-size: 12px; color: #555; font-family: ui-monospace, monospace; }
+    .step b { color: #2b5f8a; }
+    .meta { font-size: 12px; color: #888; }
+    .error { color: #b00020; }
+    form { display: flex; gap: 8px; margin-top: 12px; }
+    input { flex: 1; padding: 10px; font-size: 15px; border: 1px solid #ccc; border-radius: 6px; }
+    button { padding: 10px 16px; font-size: 15px; border: 0; border-radius: 6px; background: #2b5f8a; color: #fff; cursor: pointer; }
+    button:disabled { background: #999; cursor: wait; }
+    .examples { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+    .examples button, .small { background: #e3ebf2; color: #2b5f8a; font-size: 13px; padding: 6px 10px; }
+    ul { margin: 0 0 10px; padding-left: 20px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    td { padding: 4px 6px; border-top: 1px solid #eee; vertical-align: top; }
+    .pass { color: #2f7d32; }
+    .fail { color: #b00020; }
+  </style>
+</head>
+<body>
+  <h1>PC Build Team</h1>
+  <p class="sub">A team of AI agents puts together a PC from our parts catalog. An orchestrator runs the agents and checks their work between steps.</p>
+
+  <div class="box">
+    <div class="pipeline" id="pipeline">
+      <span class="stage" data-stage="classifier">Classifier</span>
+      <span class="stage" data-stage="planner">Planner</span>
+      <span class="stage" data-stage="builder">Builder</span>
+      <span class="stage" data-stage="evaluator">Evaluator</span>
+      <span class="stage" data-stage="replanner">Replanner</span>
+      <span class="stage" data-stage="advisor">Advisor</span>
+      <span class="stage" data-stage="finalizer">Finalizer</span>
+    </div>
+    <div id="chat"></div>
+    <form id="ask">
+      <input name="message" placeholder="Gaming PC for 1440p, budget 1200 EUR" autocomplete="off" required>
+      <button type="submit">Send</button>
+    </form>
+    <div class="examples">
+      <button type="button">Build me a gaming PC for 1080p, budget 900 EUR</button>
+      <button type="button">Make it 100 EUR cheaper</button>
+      <button type="button">Remember that I like NVIDIA cards</button>
+      <button type="button">Does the Ryzen 5 7600 work with DDR4 boards?</button>
+      <button type="button">New chat</button>
+    </div>
+  </div>
+
+  <div class="box">
+    <h2>What the team remembers about you</h2>
+    <ul id="facts"></ul>
+    <button class="small" id="forget">Forget everything</button>
+  </div>
+
+  <div class="box">
+    <h2>Evaluation</h2>
+    <p class="sub" style="margin:0 0 12px">Runs the test requests from evals.json and checks the route, the result, the budget and compatibility.</p>
+    <button id="eval">Run evaluation</button>
+    <p id="eval-summary"></p>
+    <table id="eval-table"></table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

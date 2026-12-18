@@ -1,0 +1,6 @@
+node_modules/
+.env
+data/profile.json
+data/eval-profile.json
+traces/
+.DS_Store

@@ -1,0 +1,10 @@
+[
+  { "request": "Build me a gaming PC for 1080p, budget 900 EUR", "intent": "build", "status": "complete", "budget": 900 },
+  { "request": "I need a quiet office PC for Excel and Zoom calls, max 450 EUR", "intent": "build", "status": "complete", "budget": 450 },
+  { "request": "Video editing workstation for 1600 EUR, I prefer AMD processors", "intent": "build", "status": "complete", "budget": 1600 },
+  { "request": "Chci herní PC na 1440p za 30 000 Kč", "intent": "build", "status": "complete", "budget": 1200 },
+  { "request": "A 4K gaming PC with an RTX 5080 for 600 EUR", "intent": "build", "status": "escalated", "budget": 600 },
+  { "request": "Does the Ryzen 5 7600 work with DDR4 memory boards?", "intent": "question", "status": "answered" },
+  { "request": "Remember that I play mostly at 1440p and I like NVIDIA cards", "intent": "remember", "status": "remembered" },
+  { "request": "What is the best pizza place in Prague?", "intent": "out_of_scope", "status": "refused" }
+]

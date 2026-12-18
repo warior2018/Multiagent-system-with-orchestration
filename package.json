@@ -1,0 +1,22 @@
+{
+  "name": "pc-build-team",
+  "version": "1.0.0",
+  "description": "Multi-agent system with orchestration (LangGraph.js): classifier, planner, builder, evaluator, replanner and finalizer agents that put together a PC build",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "cli": "node app.js",
+    "eval": "node app.js --eval"
+  },
+  "engines": {
+    "node": ">=20.12"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@langchain/core": "1.5.1",
+    "@langchain/google-genai": "2.3.7",
+    "@langchain/langgraph": "1.7.5",
+    "express": "^5.1.0",
+    "zod": "^4.0.0"
+  }
+}
